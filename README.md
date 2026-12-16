@@ -5,11 +5,11 @@
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg"><img src="assets/overview-light.svg" alt="1271 contributions and 135 commits in the last 12 months, 174 active days, current streak 0 days, longest 10 days, 214 repositories, 60 study repositories, 7 years on GitHub."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg"><img src="assets/overview-light.svg" alt="1276 contributions and 135 commits in the last 12 months, 175 active days, current streak 1 days, longest 10 days, 214 repositories, 60 study repositories, 7 years on GitHub."></picture>
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" alt="Contribution calendar: 1271 contributions in the last 12 months."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" alt="Contribution calendar: 1276 contributions in the last 12 months."></picture>
 </p>
 
 <p>
@@ -54,7 +54,7 @@
 | Java | 3.2% |
 | CSS | 3.2% |
 | HTML | 0.9% |
-| Other | 1.1% |
+| Other | 1.2% |
 
 | Month | Contributions |
 | --- | ---: |
@@ -69,7 +69,7 @@
 | 2026-09 | 330 |
 | 2026-10 | 254 |
 | 2026-11 | 151 |
-| 2026-12 | 95 |
+| 2026-12 | 100 |
 
 | Study track | Repositories |
 | --- | ---: |
